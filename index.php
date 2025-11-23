@@ -85,7 +85,7 @@ function shortText($text, $limit = 100) {
 
 <?php if (count($animes) === 0): ?>
   <div class="text-center py-5">
-      <img src="/mnt/data/0903e2f1-ee21-45a5-972e-ffad0d853029.png" style="width:150px;opacity:.7;">
+      <img src="./assets/notfound.png" style="width:150px;opacity:.7;">
       <h4 class="mt-3">Tidak ada anime ditemukan</h4>
   </div>
 <?php else: ?>

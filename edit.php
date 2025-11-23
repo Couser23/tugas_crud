@@ -232,8 +232,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
           </ul>
         </div>
       </div>
+      
+      <div class="card mt-3 p-3">
+        <h6>Shortcut</h6>
+        <a class="btn btn-sm btn-outline-primary w-100 mb-2" href="index.php">Kembali ke Daftar</a>
+      </div>
     </div>
-
   </div>
 </div>
 
